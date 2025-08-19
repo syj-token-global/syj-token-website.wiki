@@ -1,3 +1,5 @@
+![SYJ Token Allocation — Total Supply: 140 Billion (Non-Mintable)](tokenomics.png (2))
+
 # Total Supply: 140 Billion (Non-Mintable)
 
 Public Presale: 32%
