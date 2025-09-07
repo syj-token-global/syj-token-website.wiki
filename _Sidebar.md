@@ -8,21 +8,24 @@
 - [Security](./docs/security.md)
 - [FAQ](./docs/faq.md)
 - [Community](./docs/community.md)
+- [Problem](./docs/problem.md)
+- [Opportunity](./docs/opportunity.md)
+- [ProblemSolving](.docs/problemsolving.md)
 
 ---
 
-## 📌 Project
+## Project
 
 - [CONTRIBUTING](./CONTRIBUTING.md)
 - [LICENSE](./LICENSE)
 
 ---
 
-## 📚 Resources
+## Resources
 
 - [Whitepaper](./docs/whitepaper.md)
 - [Pitch Deck](./assets/SYJ_Token_Pitch_Deck.pdf)
-- [Website 🌐](https://www.syj-token.com)
+- [Website](https://www.syj-token.com)
 - [GitHub Repo](https://github.com/syj-token-global/syj-token-website)
 - [Telegram Community](https://t.me/syjtoken)
 - [Twitter / X](https://twitter.com/syjtoken)
@@ -30,7 +33,7 @@
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Framework:** Next.js + Tailwind CSS
 - **Blockchain:** BSC (BEP-20) + Cross-chain Support
@@ -39,7 +42,7 @@
 
 ---
 
-## 🚀 How to Run Locally
+## How to Run Locally
 
 ```bash
 # Clone the repository
